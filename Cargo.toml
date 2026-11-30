@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = ["crates/audio-engine", "src-tauri"]
+
+[profile.dev.package."*"]
+# DSP and decoders are unusably slow unoptimized; keep our own crates debuggable.
+opt-level = 2
